@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medidores</string>
+    <string name="title_list">Lecturas de Medidores</string>
+    <string name="title_form">Agregar Lectura</string>
+    <string name="btn_add">Agregar Lectura</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="hint_value">Valor del Medidor</string>
+    <string name="hint_date">Fecha</string>
+    <string name="label_type">Tipo</string>
+    <string name="type_water">Agua</string>
+    <string name="type_electricity">Luz</string>
+    <string name="type_gas">Gas</string>
+    <string name="no_readings">No hay lecturas registradas</string>
+    <string name="reading_saved">Lectura guardada exitosamente</string>
+    <string name="error_value_required">Por favor ingrese un valor</string>
+    <string name="error_date_required">Por favor seleccione una fecha</string>
+    <string name="error_type_required">Por favor seleccione un tipo</string>
+</resources>

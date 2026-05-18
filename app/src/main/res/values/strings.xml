@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Utility Meters</string>
+    <string name="title_list">Meter Readings</string>
+    <string name="title_form">Add Reading</string>
+    <string name="btn_add">Add Reading</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="hint_value">Meter Value</string>
+    <string name="hint_date">Date</string>
+    <string name="label_type">Type</string>
+    <string name="type_water">Water</string>
+    <string name="type_electricity">Electricity</string>
+    <string name="type_gas">Gas</string>
+    <string name="no_readings">No readings registered</string>
+    <string name="reading_saved">Reading saved successfully</string>
+    <string name="error_value_required">Please enter a meter value</string>
+    <string name="error_date_required">Please select a date</string>
+    <string name="error_type_required">Please select a type</string>
+</resources>
